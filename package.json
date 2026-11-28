@@ -20,7 +20,7 @@
     "@emailjs/browser": "^4.4.1",
     "@tailwindcss/vite": "^4.3.3",
     "@vercel/analytics": "^1.6.1",
-    "@yewdiel21/motion-kit": "^0.18.0",
+    "@yewdiel21/motion-kit": "^0.20.4",
     "astro": "^7.4.2",
     "groq-sdk": "^1.6.0",
     "gsap": "^3.15.0",

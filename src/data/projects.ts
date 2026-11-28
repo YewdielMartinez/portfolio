@@ -34,7 +34,38 @@ export interface Projects {
 
 export const projects: Projects = {
   en: [
-    // 00 — Cogniflow
+    // 00 — SIA-SEMUJERES
+    {
+      title: "SIA-SEMUJERES",
+      description:
+        "First place at the 2nd FIM-UAS 2026 Hackathon: it links a woman's call for help from a mobile app with the case management of Ahome's Women's Secretariat.",
+      image: "/projects/SiaSemujeres.jpeg",
+      images: [
+        "/projects/SiaSemujeresLanding.png",
+        "/projects/SiaSemujeresApp.png",
+        "/projects/SiaSemujeresTablero.png",
+        "/projects/SiaSemujeresEstadisticas.png",
+      ],
+      tags: ["React", "TypeScript", "Supabase", "PostgreSQL", "Kotlin", "Jetpack Compose", "Motion Kit"],
+      kinds: ["web", "backend", "mobile"],
+      link: "https://sia-semujeres.vercel.app/",
+      gridSize: "wide",
+      detailedDescription:
+        "Built in five days with a team of six for the 2nd FIM-UAS 2026 Hackathon, together with the Women's Secretariat of Ahome (SEMUJERES), where it won first place. It covers two of the challenge's axes: prevention and care, and internal case management. In an Android app written in Kotlin and Jetpack Compose, a woman sends a discreet alert by holding a help button for two seconds, with a countdown to cancel, a quick exit that hides the screen, a violence meter and an offline directory. On the web panel, built with React 19, TypeScript, Tailwind and Motion Kit, staff from social work, psychology and the legal area receive those alerts in a priority queue and work from a single case file: aggressor data, private documents, protection orders, referrals, follow-up notes per area, a clinical history that can be dictated by voice, an appointment calendar with an urgency list, and monthly and yearly reports. Supabase is the whole backend: PostgreSQL 17 with row-level security for seven roles, RPCs, private storage with signed URLs, Realtime and an immutable audit log. It runs only on synthetic data, as the contest required.",
+      features: [
+        "Android app: 2-second help button with countdown, quick exit with FLAG_SECURE, violence meter and offline directory",
+        "Alert queue by priority that rises to high when the person has an active protection order",
+        "Single case file with automatic folio, CURP search, duplicate detection and archiving instead of deletion",
+        "Seven roles enforced in PostgreSQL with 181 row-level security policies and an immutable audit log",
+        "Clinical history filled by voice dictation, agenda with urgency list, and monthly and yearly reports",
+        "77 SQL migrations covered by 1,232 pgTAP assertions",
+      ],
+      github: "https://github.com/YewdielMartinez/violet-code",
+      demo: "https://sia-semujeres.vercel.app/",
+      year: "2026",
+      role: "Full-Stack Developer (team of 6)",
+    },
+    // 01 — Cogniflow
     {
       title: "Cogniflow",
       description:
@@ -59,7 +90,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creator & Full-Stack Developer",
     },
-    // 01 — MiniPOS
+    // 02 — MiniPOS
     {
       title: "MiniPOS",
       description:
@@ -84,7 +115,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creator & Full-Stack Developer",
     },
-    // 02 — Yeed
+    // 03 — Yeed
     {
       title: "Yeed",
       description:
@@ -115,7 +146,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Co-creator & Full-Stack Developer",
     },
-    // 03 — ARES
+    // 04 — ARES
     {
       title: "ARES",
       description:
@@ -141,7 +172,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Full-Stack Developer (team project)",
     },
-    // 04 — Foodero
+    // 05 — Foodero
     {
       title: "Foodero",
       description:
@@ -165,7 +196,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Mobile Developer (UI Implementation)",
     },
-    // 05 — PuntoZero Web Hotel
+    // 06 — PuntoZero Web Hotel
     {
       title: "PuntoZero Web Hotel",
       description:
@@ -187,7 +218,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Full-Stack Developer",
     },
-    // 06 — LOON (formerly TRON)
+    // 07 — LOON (formerly TRON)
     {
       title: "LOON",
       description:
@@ -212,7 +243,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creator & Maintainer",
     },
-    // 07 — Motion Kit
+    // 08 — Motion Kit
     {
       title: "Motion Kit",
       description:
@@ -239,7 +270,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creator & Maintainer",
     },
-    // 08 — Kayro
+    // 09 — Kayro
     {
       title: "Kayro",
       description:
@@ -263,7 +294,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Full-Stack Developer",
     },
-    // 09 — MedicLife Landing
+    // 10 — MedicLife Landing
     {
       title: "MedicLife Landing",
       description:
@@ -286,7 +317,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Frontend Developer",
     },
-    // 10 — NewMedicLife
+    // 11 — NewMedicLife
     {
       title: "NewMedicLife",
       description:
@@ -311,7 +342,7 @@ export const projects: Projects = {
       role: "Full-Stack Developer",
       video: "https://res.cloudinary.com/dp8yf8nxi/video/upload/q_auto,f_mp4/v1773789455/2026-03-17_16-04-07_qrui2b.mp4",
     },
-    // 11 — Watchlt
+    // 12 — Watchlt
     {
       title: "Watchlt",
       description:
@@ -335,7 +366,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Frontend Developer",
     },
-    // 12 — EcoSend
+    // 13 — EcoSend
     {
       title: "EcoSend",
       description:
@@ -359,7 +390,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Frontend Developer",
     },
-    // 13 — Medic Life
+    // 14 — Medic Life
     {
       title: "Medic Life",
       description:
@@ -382,7 +413,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Full-Stack Developer",
     },
-    // 14 — Venta en Ruta app
+    // 15 — Venta en Ruta app
     {
       title: "Venta en Ruta app",
       description:
@@ -404,7 +435,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Mobile Developer",
     },
-    // 15 — PuntoZeroweb POS
+    // 16 — PuntoZeroweb POS
     {
       title: "PuntoZeroweb POS",
       description:
@@ -426,7 +457,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Full-Stack Developer",
     },
-    // 16 — PuntoZeroweb Landing
+    // 17 — PuntoZeroweb Landing
     {
       title: "PuntoZeroweb Landing",
       description:
@@ -447,7 +478,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Frontend Developer",
     },
-    // 17 — PuntoZero Facturación en Línea
+    // 18 — PuntoZero Facturación en Línea
     {
       title: "PuntoZero Online Billing",
       description:
@@ -472,7 +503,38 @@ export const projects: Projects = {
   ],
 
   es: [
-    // 00 — Cogniflow
+    // 00 — SIA-SEMUJERES
+    {
+      title: "SIA-SEMUJERES",
+      description:
+        "Primer lugar en el 2do Hackathon FIM-UAS 2026: conecta la solicitud de auxilio de una mujer desde una app móvil con la gestión de casos de la Secretaría de las Mujeres de Ahome.",
+      image: "/projects/SiaSemujeres.jpeg",
+      images: [
+        "/projects/SiaSemujeresLanding.png",
+        "/projects/SiaSemujeresApp.png",
+        "/projects/SiaSemujeresTablero.png",
+        "/projects/SiaSemujeresEstadisticas.png",
+      ],
+      tags: ["React", "TypeScript", "Supabase", "PostgreSQL", "Kotlin", "Jetpack Compose", "Motion Kit"],
+      kinds: ["web", "backend", "mobile"],
+      link: "https://sia-semujeres.vercel.app/",
+      gridSize: "wide",
+      detailedDescription:
+        "Lo construimos en cinco días, en un equipo de seis, para el 2do Hackathon FIM-UAS 2026 en vinculación con la Secretaría de las Mujeres de Ahome (SEMUJERES), donde ganó el primer lugar. Cubre dos ejes del reto: prevención y atención a la violencia, y gestión interna de casos. En una app Android con Kotlin y Jetpack Compose, la usuaria envía una alerta discreta manteniendo presionado el botón de ayuda dos segundos, con cuenta regresiva para cancelar, salida rápida que oculta la pantalla, violentómetro y directorio offline. En el panel web, hecho con React 19, TypeScript, Tailwind y Motion Kit, el personal de trabajo social, psicología y jurídico recibe esas alertas en una cola por prioridad y trabaja sobre un expediente único: datos de la persona agresora, documentos privados, órdenes de protección, canalizaciones, notas de seguimiento por área, historial clínico que se puede dictar por voz, agenda con lista de urgencias e informes mensuales y anuales. Supabase es todo el backend: PostgreSQL 17 con seguridad a nivel de fila para siete roles, RPCs, almacenamiento privado con URLs firmadas, Realtime y bitácora inmutable. Funciona solo con datos sintéticos, como pedía la convocatoria.",
+      features: [
+        "App Android: botón de ayuda de 2 segundos con cuenta regresiva, salida rápida con FLAG_SECURE, violentómetro y directorio offline",
+        "Cola de alertas por prioridad, que sube a alta si la persona tiene una orden de protección vigente",
+        "Expediente único con folio automático, búsqueda por CURP, detección de duplicados y archivado en lugar de borrado",
+        "Siete roles aplicados en PostgreSQL con 181 políticas de seguridad a nivel de fila y bitácora inmutable",
+        "Historial clínico por dictado de voz, agenda con lista de urgencias e informes mensuales y anuales",
+        "77 migraciones SQL cubiertas por 1,232 aserciones pgTAP",
+      ],
+      github: "https://github.com/YewdielMartinez/violet-code",
+      demo: "https://sia-semujeres.vercel.app/",
+      year: "2026",
+      role: "Desarrollador full-stack (equipo de 6)",
+    },
+    // 01 — Cogniflow
     {
       title: "Cogniflow",
       description:
@@ -497,7 +559,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creador y desarrollador full-stack",
     },
-    // 01 — MiniPOS
+    // 02 — MiniPOS
     {
       title: "MiniPOS",
       description:
@@ -522,7 +584,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creador y desarrollador full-stack",
     },
-    // 02 — Yeed
+    // 03 — Yeed
     {
       title: "Yeed",
       description:
@@ -553,7 +615,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Cocreador y desarrollador full-stack",
     },
-    // 03 — ARES
+    // 04 — ARES
     {
       title: "ARES",
       description:
@@ -579,7 +641,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Desarrollador Full-Stack (proyecto en equipo)",
     },
-    // 04 — Foodero
+    // 05 — Foodero
     {
       title: "Foodero",
       description:
@@ -603,7 +665,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Desarrollador Móvil (Implementación UI)",
     },
-    // 05 — PuntoZero Web Hotel
+    // 06 — PuntoZero Web Hotel
     {
       title: "PuntoZero Web Hotel",
       description:
@@ -625,7 +687,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Full-Stack",
     },
-    // 06 — LOON (antes TRON)
+    // 07 — LOON (antes TRON)
     {
       title: "LOON",
       description:
@@ -650,7 +712,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creador y mantenedor",
     },
-    // 07 — Motion Kit
+    // 08 — Motion Kit
     {
       title: "Motion Kit",
       description:
@@ -677,7 +739,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creador y mantenedor",
     },
-    // 08 — Kayro
+    // 09 — Kayro
     {
       title: "Kayro",
       description:
@@ -701,7 +763,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Desarrollador Full-Stack",
     },
-    // 09 — MedicLife Landing
+    // 10 — MedicLife Landing
     {
       title: "MedicLife Landing",
       description:
@@ -724,7 +786,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Frontend",
     },
-    // 10 — NewMedicLife
+    // 11 — NewMedicLife
     {
       title: "NewMedicLife",
       description:
@@ -749,7 +811,7 @@ export const projects: Projects = {
       role: "Desarrollador Full-Stack",
       video: "https://res.cloudinary.com/dp8yf8nxi/video/upload/q_auto,f_mp4/v1773789455/2026-03-17_16-04-07_qrui2b.mp4",
     },
-    // 11 — Watchlt
+    // 12 — Watchlt
     {
       title: "Watchlt",
       description:
@@ -773,7 +835,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Desarrollador Frontend",
     },
-    // 12 — EcoSend
+    // 13 — EcoSend
     {
       title: "EcoSend",
       description:
@@ -797,7 +859,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Desarrollador Frontend",
     },
-    // 13 — Medic Life
+    // 14 — Medic Life
     {
       title: "Medic Life",
       description:
@@ -820,7 +882,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Desarrollador Full-Stack",
     },
-    // 14 — Venta en Ruta app
+    // 15 — Venta en Ruta app
     {
       title: "Venta en Ruta app",
       description:
@@ -842,7 +904,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Móvil",
     },
-    // 15 — PuntoZeroweb POS
+    // 16 — PuntoZeroweb POS
     {
       title: "PuntoZeroweb POS",
       description:
@@ -864,7 +926,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Full-Stack",
     },
-    // 16 — PuntoZeroweb Landing
+    // 17 — PuntoZeroweb Landing
     {
       title: "PuntoZeroweb Landing",
       description:
@@ -885,7 +947,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Frontend",
     },
-    // 17 — PuntoZero Facturación en Línea
+    // 18 — PuntoZero Facturación en Línea
     {
       title: "PuntoZero Facturación en Línea",
       description:
