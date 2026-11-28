@@ -26,36 +26,36 @@ const root = document.documentElement;
 root.classList.add('motion-ready');
 
 // Language first, so nothing animates in and then changes text.
-applyI18n(document, getLang());
-initCore();
+{const __t=performance.now();applyI18n(document, getLang());(window.__inits??=[]).push(['applyI18n',performance.now()-__t]);}
+{const __t=performance.now();initCore();(window.__inits??=[]).push(['initCore',performance.now()-__t]);}
 
 // Interactions that do not depend on measured text.
-initToaster();
-initSettings();
-initContactForm();
-initProjectDialog();
-initCvViewer();
-initPortfolioChat();
-initSectionMenu();
+{const __t=performance.now();initToaster();(window.__inits??=[]).push(['initToaster',performance.now()-__t]);}
+{const __t=performance.now();initSettings();(window.__inits??=[]).push(['initSettings',performance.now()-__t]);}
+{const __t=performance.now();initContactForm();(window.__inits??=[]).push(['initContactForm',performance.now()-__t]);}
+{const __t=performance.now();initProjectDialog();(window.__inits??=[]).push(['initProjectDialog',performance.now()-__t]);}
+{const __t=performance.now();initCvViewer();(window.__inits??=[]).push(['initCvViewer',performance.now()-__t]);}
+{const __t=performance.now();initPortfolioChat();(window.__inits??=[]).push(['initPortfolioChat',performance.now()-__t]);}
+{const __t=performance.now();initSectionMenu();(window.__inits??=[]).push(['initSectionMenu',performance.now()-__t]);}
 
 const fontsReady = Promise.race([document.fonts.ready, new Promise((resolve) => setTimeout(resolve, 1500))]);
 
 fontsReady.then(() => {
-  initFitText();
-  initWords();
-  initFlows();
-  initPortfolioEffects();
+  {const __t=performance.now();initFitText();(window.__inits??=[]).push(['initFitText',performance.now()-__t]);}
+  {const __t=performance.now();initWords();(window.__inits??=[]).push(['initWords',performance.now()-__t]);}
+  {const __t=performance.now();initFlows();(window.__inits??=[]).push(['initFlows',performance.now()-__t]);}
+  {const __t=performance.now();initPortfolioEffects();(window.__inits??=[]).push(['initPortfolioEffects',performance.now()-__t]);}
 
   const hero = document.querySelector<HTMLElement>('[data-hero-cards]');
-  if (hero) initHeroCards(hero);
+  {const __t=performance.now();if (hero) initHeroCards(hero);(window.__inits??=[]).push(['initHeroCards',performance.now()-__t]);}
   const carousel = document.querySelector<HTMLElement>('[data-carousel]');
-  if (carousel) initCarousel(carousel);
+  {const __t=performance.now();if (carousel) initCarousel(carousel);(window.__inits??=[]).push(['initCarousel',performance.now()-__t]);}
 
-  initPiles();
-  initArchiveFilters();
-  initCascades();
-  initCursors();
-  initFooterStretch();
-  initSectionLabel();
+  {const __t=performance.now();initPiles();(window.__inits??=[]).push(['initPiles',performance.now()-__t]);}
+  {const __t=performance.now();initArchiveFilters();(window.__inits??=[]).push(['initArchiveFilters',performance.now()-__t]);}
+  {const __t=performance.now();initCascades();(window.__inits??=[]).push(['initCascades',performance.now()-__t]);}
+  {const __t=performance.now();initCursors();(window.__inits??=[]).push(['initCursors',performance.now()-__t]);}
+  {const __t=performance.now();initFooterStretch();(window.__inits??=[]).push(['initFooterStretch',performance.now()-__t]);}
+  {const __t=performance.now();initSectionLabel();(window.__inits??=[]).push(['initSectionLabel',performance.now()-__t]);}
   ScrollTrigger.refresh();
 });

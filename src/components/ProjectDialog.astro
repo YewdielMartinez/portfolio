@@ -233,8 +233,8 @@ import { projects } from '../data/projects';
     scale: 1.22;
   }
 
-  /* Portrait/square captures (phones) keep their full frame at a readable width */
-  .pd__shot-frame:not(.pd__shot-frame--wide) {
+  /* Portrait/square captures (phones, tall panels) keep their full frame at a readable width */
+  .pd__shot-frame:not(.pd__shot-frame--wide):not(.pd__shot-frame--natural) {
     max-width: 30rem;
   }
 

@@ -28,13 +28,13 @@ export function initProjectDialog() {
 
   function openProject(trigger: HTMLElement) {
     const template = templateFor(trigger.dataset.project ?? '');
-    if (!template || kit.isOpen) return;
+    if (!template || kit.isOpen || dialog!.hasAttribute('data-mk-closing')) return;
     content!.replaceChildren(template.content.cloneNode(true));
     applyI18n(content!);
     // Measure the final heading before Motion Kit transforms the surface and body.
     title.reset();
     trigger.setAttribute('data-project-opening', '');
-    dialog!.showModal();
+    if (!dialog!.hasAttribute('open')) dialog!.showModal();
     // A closed dialog has no box to scroll, and Chromium restores the last offset on showing it.
     content!.scrollTop = 0;
     const source = trigger.querySelector<HTMLElement>('[data-project-title]');
@@ -49,14 +49,15 @@ export function initProjectDialog() {
     if (trigger && !dialog.contains(trigger)) openProject(trigger);
   });
 
-  // The closing copy is built from the markup, which has no scroll position: carry it over.
-  dialog.addEventListener('mk:close', () => {
-    title.close();
-    const y = content.scrollTop;
-    const article = content.firstElementChild as HTMLElement | null;
-    if (y && article) article.style.translate = `0 ${-y}px`;
+  dialog.addEventListener('mk:close', (e) => {
+    content.querySelectorAll('video').forEach((video) => video.pause());
+    if ((e as CustomEvent<{ inPlace?: boolean }>).detail?.inPlace) title.reset();
+    else title.close();
   });
-  dialog.addEventListener('mk:closed', () => content.replaceChildren()); // also stops any playing video
+  dialog.addEventListener('mk:after-close', () => {
+    title.reset();
+    content.replaceChildren(); // also stops any playing video
+  });
 
   // Install snippets (e.g. `npm i loon-core`)
   content.addEventListener('click', async (e) => {

@@ -9,6 +9,8 @@ export interface Project {
   image: string;
   /** Extra screenshots shown in the archive pile; `image` stays the cover. */
   images?: string[];
+  /** Keep landscape gallery captures at their natural aspect ratio instead of 16:9 / 4:3 mockup cropping. */
+  naturalShots?: boolean;
   tags: string[];
   /** Archive filters this project appears under */
   kinds?: ProjectKind[];
@@ -34,7 +36,41 @@ export interface Projects {
 
 export const projects: Projects = {
   en: [
-    // 00 — SIA-SEMUJERES
+    // 00 — Selachi
+    {
+      title: "Selachi",
+      description:
+        "Personal native Windows terminal built in Rust and GPUI for working with AI agents: tracks token spend, git and PR status, agent chat threads, and gated agent-to-agent delegation.",
+      image: "/projects/Selachi.png",
+      images: [
+        "/projects/SelachiLanding.png",
+        "/projects/SelachiChat.png",
+        "/projects/SelachiMapaAgentes.png",
+        "/projects/SelachiUso.png",
+        "/projects/SelachiGit.png",
+        "/projects/SelachiRendimiento.png",
+      ],
+      naturalShots: true,
+      tags: ["Rust", "GPUI", "Windows", "ConPTY", "MCP", "AI Agents"],
+      kinds: ["ai"],
+      link: "https://selachi-landing.vercel.app/",
+      gridSize: "wide",
+      detailedDescription:
+        "Selachi is a personal project I built for my own daily workflow and needs: a native, lightweight Windows terminal written in Rust and GPUI designed specifically for working with AI coding agents. It pairs real ConPTY shells (PowerShell, cmd, Git Bash, WSL) with the panels I used to keep scattered across separate tools. It reads the local logs and databases of Claude Code, Codex, OpenCode and Antigravity — without sending data to any server — to show billable tokens, estimated cost per session, day, week and branch, 5-hour and 7-day limits, and exhaustion forecasts. Alongside the terminal, you can chat with Claude Code, Codex, OpenCode, Gemini and Antigravity in threads using each CLI's own session (no API keys), review git changes, checkpoints, worktrees and PR/CI checks via gh, inspect files and diffs in a built-in viewer, and clean up orphaned processes and port zombies tracked through Windows Job Objects. Through a stdio MCP server and CLI (selachi-agent), one agent can delegate subtasks to another inside isolated git worktrees with permission ceilings, concurrency/depth/timeout caps, daily token budgets, secret redaction, a live Subagent Map and human approval before any command runs or diff is applied. Built with a patched GPUI frame clock and lazy path textures, its own benchmark suite measures ~86 MB of idle private RAM and ~236 ms cold startup on Windows. Open-source (MIT) with a per-user Windows installer and a docs site built with Astro and Motion Kit.",
+      features: [
+        "Native Rust + GPUI Windows terminal over ConPTY: ~86 MB private RAM at idle and ~236 ms startup (measured against Windows Terminal and Warp)",
+        "Local token and cost telemetry by session, day, week and branch, with 5h/7d rate limits and exhaustion forecasts — zero external servers",
+        "Unified terminal and chat threads for Claude Code, Codex, OpenCode, Gemini and Antigravity using each CLI's session, plus a chat ↔ terminal bridge",
+        "Agent-to-agent delegation harness via stdio MCP (8 tools) and selachi-agent CLI, with permission ceilings, worktree isolation, TOML profiles, Subagent Map and user approvals",
+        "Built-in Git panel (stage, commit, inline diffs, checkpoints, worktrees, PR & CI checks via gh) and Windows Job Object process manager for orphans and port zombies",
+        "Read-only code/diff viewer with downloadable grammar plugins, 5 live layout presets, Ctrl+K command palette, OSC 133 command blocks and secret redaction",
+      ],
+      github: "https://github.com/YewdielMartinez/selachi",
+      demo: "https://selachi-landing.vercel.app/",
+      year: "2026",
+      role: "Creator & Developer (Personal project)",
+    },
+    // 01 — SIA-SEMUJERES
     {
       title: "SIA-SEMUJERES",
       description:
@@ -65,7 +101,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Full-Stack Developer (team of 6)",
     },
-    // 01 — Cogniflow
+    // 02 — Cogniflow
     {
       title: "Cogniflow",
       description:
@@ -90,7 +126,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creator & Full-Stack Developer",
     },
-    // 02 — MiniPOS
+    // 03 — MiniPOS
     {
       title: "MiniPOS",
       description:
@@ -115,7 +151,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creator & Full-Stack Developer",
     },
-    // 03 — Yeed
+    // 04 — Yeed
     {
       title: "Yeed",
       description:
@@ -146,7 +182,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Co-creator & Full-Stack Developer",
     },
-    // 04 — ARES
+    // 05 — ARES
     {
       title: "ARES",
       description:
@@ -172,7 +208,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Full-Stack Developer (team project)",
     },
-    // 05 — Foodero
+    // 06 — Foodero
     {
       title: "Foodero",
       description:
@@ -196,7 +232,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Mobile Developer (UI Implementation)",
     },
-    // 06 — PuntoZero Web Hotel
+    // 07 — PuntoZero Web Hotel
     {
       title: "PuntoZero Web Hotel",
       description:
@@ -218,7 +254,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Full-Stack Developer",
     },
-    // 07 — LOON (formerly TRON)
+    // 08 — LOON (formerly TRON)
     {
       title: "LOON",
       description:
@@ -243,7 +279,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creator & Maintainer",
     },
-    // 08 — Motion Kit
+    // 09 — Motion Kit
     {
       title: "Motion Kit",
       description:
@@ -270,7 +306,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creator & Maintainer",
     },
-    // 09 — Kayro
+    // 10 — Kayro
     {
       title: "Kayro",
       description:
@@ -294,7 +330,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Full-Stack Developer",
     },
-    // 10 — MedicLife Landing
+    // 11 — MedicLife Landing
     {
       title: "MedicLife Landing",
       description:
@@ -317,7 +353,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Frontend Developer",
     },
-    // 11 — NewMedicLife
+    // 12 — NewMedicLife
     {
       title: "NewMedicLife",
       description:
@@ -342,7 +378,7 @@ export const projects: Projects = {
       role: "Full-Stack Developer",
       video: "https://res.cloudinary.com/dp8yf8nxi/video/upload/q_auto,f_mp4/v1773789455/2026-03-17_16-04-07_qrui2b.mp4",
     },
-    // 12 — Watchlt
+    // 13 — Watchlt
     {
       title: "Watchlt",
       description:
@@ -366,7 +402,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Frontend Developer",
     },
-    // 13 — EcoSend
+    // 14 — EcoSend
     {
       title: "EcoSend",
       description:
@@ -390,7 +426,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Frontend Developer",
     },
-    // 14 — Medic Life
+    // 15 — Medic Life
     {
       title: "Medic Life",
       description:
@@ -413,7 +449,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Full-Stack Developer",
     },
-    // 15 — Venta en Ruta app
+    // 16 — Venta en Ruta app
     {
       title: "Venta en Ruta app",
       description:
@@ -435,7 +471,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Mobile Developer",
     },
-    // 16 — PuntoZeroweb POS
+    // 17 — PuntoZeroweb POS
     {
       title: "PuntoZeroweb POS",
       description:
@@ -457,7 +493,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Full-Stack Developer",
     },
-    // 17 — PuntoZeroweb Landing
+    // 18 — PuntoZeroweb Landing
     {
       title: "PuntoZeroweb Landing",
       description:
@@ -478,7 +514,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Frontend Developer",
     },
-    // 18 — PuntoZero Facturación en Línea
+    // 19 — PuntoZero Facturación en Línea
     {
       title: "PuntoZero Online Billing",
       description:
@@ -503,7 +539,41 @@ export const projects: Projects = {
   ],
 
   es: [
-    // 00 — SIA-SEMUJERES
+    // 00 — Selachi
+    {
+      title: "Selachi",
+      description:
+        "Proyecto personal: terminal nativa y ligera para Windows en Rust y GPUI hecha para trabajar con agentes de IA; muestra gasto de tokens, estado de git y PR, chat con agentes y delegación controlada.",
+      image: "/projects/Selachi.png",
+      images: [
+        "/projects/SelachiLanding.png",
+        "/projects/SelachiChat.png",
+        "/projects/SelachiMapaAgentes.png",
+        "/projects/SelachiUso.png",
+        "/projects/SelachiGit.png",
+        "/projects/SelachiRendimiento.png",
+      ],
+      naturalShots: true,
+      tags: ["Rust", "GPUI", "Windows", "ConPTY", "MCP", "Agentes de IA"],
+      kinds: ["ai"],
+      link: "https://selachi-landing.vercel.app/",
+      gridSize: "wide",
+      detailedDescription:
+        "Selachi es un proyecto personal que construí para mi propio uso y necesidades diarias: una terminal nativa y ligera para Windows escrita en Rust y GPUI, diseñada para trabajar con agentes de IA. Combina shells reales sobre ConPTY (PowerShell, cmd, Git Bash, WSL) con los paneles que normalmente tenía repartidos entre distintas herramientas. Lee los registros y bases de datos locales de Claude Code, Codex, OpenCode y Antigravity — sin enviar nada a ningún servidor — para mostrar tokens facturables, coste estimado por sesión, día, semana y rama, límites de 5 horas y 7 días, y pronósticos de agotamiento. Además de la terminal, permite chatear en hilos con Claude Code, Codex, OpenCode, Gemini y Antigravity usando la sesión de cada CLI (sin pedir claves de API), gestionar git, checkpoints, worktrees y checks de PR/CI con gh, revisar código y diffs en un visor integrado, y detectar procesos huérfanos o zombis de puerto mediante Job Objects de Windows. A través de un servidor MCP por stdio y el CLI selachi-agent, un agente puede delegar subtareas en otro dentro de worktrees aislados, con techo de permisos, límites de profundidad, concurrencia, tiempo y presupuesto diario de tokens, redacción de secretos, un Mapa de subagentes en vivo y tu aprobación antes de ejecutar comandos o aplicar cambios. Con un parche propio en GPUI para reloj de frames bajo demanda y texturas perezosas, su propio harness de benchmarks mide ~86 MB de RAM privada en reposo y ~236 ms de arranque en Windows. Es software libre (MIT), cuenta con instalador por usuario y sitio de documentación hecho con Astro y Motion Kit.",
+      features: [
+        "Terminal nativa en Rust + GPUI sobre ConPTY para Windows: ~86 MB de RAM privada en reposo y ~236 ms de arranque (medida frente a Windows Terminal y Warp)",
+        "Telemetría local de tokens y coste por sesión, día, semana y rama, con límites de 5 h / 7 días y pronóstico de agotamiento, sin enviar datos a servidores",
+        "Terminal y chat en hilos para Claude Code, Codex, OpenCode, Gemini y Antigravity con la sesión de cada CLI y puente chat ↔ terminal",
+        "Harness de delegación entre agentes por servidor MCP stdio (8 herramientas) y CLI selachi-agent, con límites, aislamiento en worktrees, perfiles TOML, Mapa de subagentes y aprobaciones",
+        "Panel de Git integrado (stage, commit, diffs en línea, checkpoints, worktrees, estado de PR y CI con gh) y gestor de procesos con Job Objects de Windows para huérfanos y zombis de puerto",
+        "Visor de código y diffs con plugins de gramática, 5 presets de layout en vivo, paleta de comandos Ctrl+K, bloques OSC 133 y redacción de secretos",
+      ],
+      github: "https://github.com/YewdielMartinez/selachi",
+      demo: "https://selachi-landing.vercel.app/",
+      year: "2026",
+      role: "Creador y desarrollador (proyecto personal)",
+    },
+    // 01 — SIA-SEMUJERES
     {
       title: "SIA-SEMUJERES",
       description:
@@ -534,7 +604,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Desarrollador full-stack (equipo de 6)",
     },
-    // 01 — Cogniflow
+    // 02 — Cogniflow
     {
       title: "Cogniflow",
       description:
@@ -559,7 +629,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creador y desarrollador full-stack",
     },
-    // 02 — MiniPOS
+    // 03 — MiniPOS
     {
       title: "MiniPOS",
       description:
@@ -584,7 +654,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creador y desarrollador full-stack",
     },
-    // 03 — Yeed
+    // 04 — Yeed
     {
       title: "Yeed",
       description:
@@ -615,7 +685,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Cocreador y desarrollador full-stack",
     },
-    // 04 — ARES
+    // 05 — ARES
     {
       title: "ARES",
       description:
@@ -641,7 +711,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Desarrollador Full-Stack (proyecto en equipo)",
     },
-    // 05 — Foodero
+    // 06 — Foodero
     {
       title: "Foodero",
       description:
@@ -665,7 +735,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Desarrollador Móvil (Implementación UI)",
     },
-    // 06 — PuntoZero Web Hotel
+    // 07 — PuntoZero Web Hotel
     {
       title: "PuntoZero Web Hotel",
       description:
@@ -687,7 +757,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Full-Stack",
     },
-    // 07 — LOON (antes TRON)
+    // 08 — LOON (antes TRON)
     {
       title: "LOON",
       description:
@@ -712,7 +782,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creador y mantenedor",
     },
-    // 08 — Motion Kit
+    // 09 — Motion Kit
     {
       title: "Motion Kit",
       description:
@@ -739,7 +809,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creador y mantenedor",
     },
-    // 09 — Kayro
+    // 10 — Kayro
     {
       title: "Kayro",
       description:
@@ -763,7 +833,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Desarrollador Full-Stack",
     },
-    // 10 — MedicLife Landing
+    // 11 — MedicLife Landing
     {
       title: "MedicLife Landing",
       description:
@@ -786,7 +856,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Frontend",
     },
-    // 11 — NewMedicLife
+    // 12 — NewMedicLife
     {
       title: "NewMedicLife",
       description:
@@ -811,7 +881,7 @@ export const projects: Projects = {
       role: "Desarrollador Full-Stack",
       video: "https://res.cloudinary.com/dp8yf8nxi/video/upload/q_auto,f_mp4/v1773789455/2026-03-17_16-04-07_qrui2b.mp4",
     },
-    // 12 — Watchlt
+    // 13 — Watchlt
     {
       title: "Watchlt",
       description:
@@ -835,7 +905,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Desarrollador Frontend",
     },
-    // 13 — EcoSend
+    // 14 — EcoSend
     {
       title: "EcoSend",
       description:
@@ -859,7 +929,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Desarrollador Frontend",
     },
-    // 14 — Medic Life
+    // 15 — Medic Life
     {
       title: "Medic Life",
       description:
@@ -882,7 +952,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Desarrollador Full-Stack",
     },
-    // 15 — Venta en Ruta app
+    // 16 — Venta en Ruta app
     {
       title: "Venta en Ruta app",
       description:
@@ -904,7 +974,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Móvil",
     },
-    // 16 — PuntoZeroweb POS
+    // 17 — PuntoZeroweb POS
     {
       title: "PuntoZeroweb POS",
       description:
@@ -926,7 +996,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Full-Stack",
     },
-    // 17 — PuntoZeroweb Landing
+    // 18 — PuntoZeroweb Landing
     {
       title: "PuntoZeroweb Landing",
       description:
@@ -947,7 +1017,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Frontend",
     },
-    // 18 — PuntoZero Facturación en Línea
+    // 19 — PuntoZero Facturación en Línea
     {
       title: "PuntoZero Facturación en Línea",
       description:

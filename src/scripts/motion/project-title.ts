@@ -1,3 +1,4 @@
+import { TIMING } from '@yewdiel21/motion-kit';
 import { gsap, reduced } from './core';
 
 const HIDDEN = 'data-project-title-hidden';
@@ -42,6 +43,19 @@ export function createProjectTitleTransition(scrollport: HTMLElement) {
   function fly(from: HTMLElement, to: HTMLElement, duration: number, closing: boolean) {
     // Closing during the entrance continues from the words currently on screen.
     const midway = flight !== null;
+    if (closing && !midway) {
+      const port = scrollport.getBoundingClientRect();
+      const fromRect = from.getBoundingClientRect();
+      const toRect = to.getBoundingClientRect();
+      if (
+        fromRect.bottom <= port.top || fromRect.top >= port.bottom ||
+        toRect.width <= 0 || toRect.height <= 0 ||
+        toRect.bottom < 0 || toRect.top > innerHeight || toRect.right < 0 || toRect.left > innerWidth
+      ) {
+        reset();
+        return;
+      }
+    }
     const start = wordsOf(flight ?? from);
     const end = wordsOf(to);
     stopFlight();
@@ -125,10 +139,10 @@ export function createProjectTitleTransition(scrollport: HTMLElement) {
       reset();
       origin = source;
       heading = target;
-      fly(source, target, 0.7, false);
+      fly(source, target, TIMING.dialog.open, false);
     },
     close() {
-      if (origin && heading) fly(heading, origin, 0.5, true);
+      if (origin && heading) fly(heading, origin, TIMING.dialog.close, true);
     },
     reset,
   };
