@@ -36,7 +36,40 @@ export interface Projects {
 
 export const projects: Projects = {
   en: [
-    // 00 — Selachi
+    // 00 — Motion Kit GPUI
+    {
+      title: "Motion Kit GPUI",
+      description:
+        "Native Rust UI library for GPUI bringing the Motion Kit design language to desktop apps: tokens, 3 themes, 67 pixel-art icons, components, dockable panels and a Storybook-style gallery.",
+      image: "/projects/MotionKitGpui.png",
+      images: [
+        "/projects/MotionKitGpuiColores.png",
+        "/projects/MotionKitGpuiIconos.png",
+        "/projects/MotionKitGpuiButtons.png",
+        "/projects/MotionKitGpuiTextField.png",
+        "/projects/MotionKitGpuiSelect.png",
+        "/projects/MotionKitGpuiPaneles.png",
+      ],
+      naturalShots: true,
+      tags: ["Rust", "GPUI", "Design System", "Windows", "UI Library", "Open Source"],
+      kinds: ["library"],
+      link: "#",
+      gridSize: "wide",
+      detailedDescription:
+        "Motion Kit GPUI brings the Motion Kit design language to native Rust desktop apps built with GPUI (Zed's GPU-accelerated UI framework). Extracted from Selachi and maintained as a standalone MIT-licensed workspace, it separates zones by tonal surfaces instead of divider lines, uses floating rounded cards, gray pill active states, and a calibrated dual-blue system (#00AAFF for signal, #005EEB for primary actions), with zero idle animations for 0% idle CPU. The workspace is split into four crates: mk_theme (dark, light and OLED tokens, automatic accent derivation, embedded DM Sans and Geist Mono fonts, 4 px spacing and motion curves), mk_icons (52 crisp 16×16 pixel-art UI icons plus 15 file-type icons with an embedded AssetSource and SVG rule tests), mk_ui (buttons, pills, IME-ready TextField and TextArea, Select, Checkbox, RadioGroup, Toggle, Slider, SegmentedControl, Popover, Tooltip, VirtualList, Card, DitherMeter, Spinner, DropZone, selectable text, keyboard focus rings, layout audit probes and test-support helpers) and mk_panels (PanelProvider, TabModel and PanelRegistry contracts). It ships with a patched fork of gpui 0.2.2 (on-demand frame clock, lazy path textures and flex text-measurement fixes) and mk-gallery, an interactive explorer app in English and Spanish with live theme/accent switching and compiler-verified code snippets.",
+      features: [
+        "Four modular Rust crates: mk_theme, mk_icons, mk_ui and mk_panels, extracted from Selachi for any GPUI app",
+        "Light, dark and OLED design tokens with automatic accent derivation, embedded DM Sans & Geist Mono fonts and 4 px grid",
+        "67 crisp 16×16 pixel-art SVG icons (52 UI + 15 file types) shipped as an embedded AssetSource with automated SVG rule tests",
+        "20+ interactive components (Button, TextField/TextArea with IME, Select, VirtualList, Popover, DitherMeter, DropZone…) plus keyboard focus rings and test-support",
+        "Patched gpui 0.2.2 fork with an on-demand frame clock (0% idle CPU), lazy path textures and flex text-measurement fixes",
+        "mk-gallery explorer app in ES/EN with live theme & accent switching, keyboard navigation and compiler-checked copyable code snippets",
+      ],
+      github: "https://github.com/YewdielMartinez/motion-kit-gpui",
+      year: "2026",
+      role: "Creator & Maintainer",
+    },
+    // 01 — Selachi
     {
       title: "Selachi",
       description:
@@ -70,7 +103,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creator & Developer (Personal project)",
     },
-    // 01 — SIA-SEMUJERES
+    // 02 — SIA-SEMUJERES
     {
       title: "SIA-SEMUJERES",
       description:
@@ -101,7 +134,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Full-Stack Developer (team of 6)",
     },
-    // 02 — Cogniflow
+    // 03 — Cogniflow
     {
       title: "Cogniflow",
       description:
@@ -126,7 +159,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creator & Full-Stack Developer",
     },
-    // 03 — MiniPOS
+    // 04 — MiniPOS
     {
       title: "MiniPOS",
       description:
@@ -151,7 +184,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creator & Full-Stack Developer",
     },
-    // 04 — Yeed
+    // 05 — Yeed
     {
       title: "Yeed",
       description:
@@ -182,7 +215,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Co-creator & Full-Stack Developer",
     },
-    // 05 — ARES
+    // 06 — ARES
     {
       title: "ARES",
       description:
@@ -208,7 +241,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Full-Stack Developer (team project)",
     },
-    // 06 — Foodero
+    // 07 — Foodero
     {
       title: "Foodero",
       description:
@@ -232,7 +265,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Mobile Developer (UI Implementation)",
     },
-    // 07 — PuntoZero Web Hotel
+    // 08 — PuntoZero Web Hotel
     {
       title: "PuntoZero Web Hotel",
       description:
@@ -254,7 +287,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Full-Stack Developer",
     },
-    // 08 — LOON (formerly TRON)
+    // 09 — LOON (formerly TRON)
     {
       title: "LOON",
       description:
@@ -279,7 +312,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creator & Maintainer",
     },
-    // 09 — Motion Kit
+    // 10 — Motion Kit
     {
       title: "Motion Kit",
       description:
@@ -306,7 +339,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creator & Maintainer",
     },
-    // 10 — Kayro
+    // 11 — Kayro
     {
       title: "Kayro",
       description:
@@ -330,7 +363,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Full-Stack Developer",
     },
-    // 11 — MedicLife Landing
+    // 12 — MedicLife Landing
     {
       title: "MedicLife Landing",
       description:
@@ -353,7 +386,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Frontend Developer",
     },
-    // 12 — NewMedicLife
+    // 13 — NewMedicLife
     {
       title: "NewMedicLife",
       description:
@@ -378,7 +411,7 @@ export const projects: Projects = {
       role: "Full-Stack Developer",
       video: "https://res.cloudinary.com/dp8yf8nxi/video/upload/q_auto,f_mp4/v1773789455/2026-03-17_16-04-07_qrui2b.mp4",
     },
-    // 13 — Watchlt
+    // 14 — Watchlt
     {
       title: "Watchlt",
       description:
@@ -402,7 +435,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Frontend Developer",
     },
-    // 14 — EcoSend
+    // 15 — EcoSend
     {
       title: "EcoSend",
       description:
@@ -426,7 +459,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Frontend Developer",
     },
-    // 15 — Medic Life
+    // 16 — Medic Life
     {
       title: "Medic Life",
       description:
@@ -449,7 +482,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Full-Stack Developer",
     },
-    // 16 — Venta en Ruta app
+    // 17 — Venta en Ruta app
     {
       title: "Venta en Ruta app",
       description:
@@ -471,7 +504,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Mobile Developer",
     },
-    // 17 — PuntoZeroweb POS
+    // 18 — PuntoZeroweb POS
     {
       title: "PuntoZeroweb POS",
       description:
@@ -493,7 +526,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Full-Stack Developer",
     },
-    // 18 — PuntoZeroweb Landing
+    // 19 — PuntoZeroweb Landing
     {
       title: "PuntoZeroweb Landing",
       description:
@@ -514,7 +547,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Frontend Developer",
     },
-    // 19 — PuntoZero Facturación en Línea
+    // 20 — PuntoZero Facturación en Línea
     {
       title: "PuntoZero Online Billing",
       description:
@@ -539,7 +572,40 @@ export const projects: Projects = {
   ],
 
   es: [
-    // 00 — Selachi
+    // 00 — Motion Kit GPUI
+    {
+      title: "Motion Kit GPUI",
+      description:
+        "Librería nativa de UI en Rust para GPUI con la línea de diseño de Motion Kit: tokens, 3 temas, 67 iconos pixel art, componentes, paneles acoplables y galería interactiva.",
+      image: "/projects/MotionKitGpui.png",
+      images: [
+        "/projects/MotionKitGpuiColores.png",
+        "/projects/MotionKitGpuiIconos.png",
+        "/projects/MotionKitGpuiButtons.png",
+        "/projects/MotionKitGpuiTextField.png",
+        "/projects/MotionKitGpuiSelect.png",
+        "/projects/MotionKitGpuiPaneles.png",
+      ],
+      naturalShots: true,
+      tags: ["Rust", "GPUI", "Sistema de diseño", "Windows", "Librería UI", "Open Source"],
+      kinds: ["library"],
+      link: "#",
+      gridSize: "wide",
+      detailedDescription:
+        "Motion Kit GPUI lleva la línea de diseño de Motion Kit a aplicaciones de escritorio nativas en Rust construidas con GPUI (el framework acelerado por GPU de Zed). Extraída de Selachi y mantenida como biblioteca independiente bajo licencia MIT, separa las zonas por tono en lugar de líneas divisorias, usa tarjetas redondeadas flotantes, píldoras grises para el estado activo y un sistema de dos azules (#00AAFF para señal y #005EEB para acciones principales), sin animaciones en reposo para mantener 0 % de CPU. El workspace se divide en cuatro crates: mk_theme (tokens oscuro, claro y OLED, derivación automática del acento, fuentes DM Sans y Geist Mono embebidas, espaciado de 4 px y curvas de movimiento), mk_icons (52 iconos pixel art de 16×16 más 15 de tipo de archivo con AssetSource embebido y pruebas de reglas SVG), mk_ui (botones, pills, TextField y TextArea con IME, Select, Checkbox, RadioGroup, Toggle, Slider, SegmentedControl, Popover, Tooltip, VirtualList, Card, DitherMeter, Spinner, DropZone, texto seleccionable, foco de teclado, sonda de auditoría de maquetación y utilidades de test) y mk_panels (contratos PanelProvider, TabModel y PanelRegistry). Incluye un fork parcheado de gpui 0.2.2 (reloj de frames bajo demanda, texturas de paths perezosas y corrección de medición de texto en filas flex) y mk-gallery, una app exploradora en español e inglés con cambio de tema y acento en vivo y fragmentos de código verificados por el compilador.",
+      features: [
+        "Cuatro crates modulares en Rust: mk_theme, mk_icons, mk_ui y mk_panels, extraídas de Selachi para cualquier app GPUI",
+        "Tokens para modo claro, oscuro y OLED con derivación automática del acento, fuentes DM Sans y Geist Mono embebidas y rejilla de 4 px",
+        "67 iconos SVG pixel art de 16×16 sin antialias (52 de UI y 15 de tipo de archivo) en un AssetSource embebido con tests de reglas SVG",
+        "Más de 20 componentes interactivos (Button, TextField/TextArea con IME, Select, VirtualList, Popover, DitherMeter, DropZone…), foco de teclado y feature test-support",
+        "Fork parcheado de gpui 0.2.2 con reloj de frames bajo demanda (0 % de CPU en reposo), texturas de paths perezosas y corrección de medición de texto en filas flex",
+        "App exploradora mk-gallery en español e inglés con cambio de tema y acento en vivo, navegación por teclado y fragmentos de código verificados por el compilador",
+      ],
+      github: "https://github.com/YewdielMartinez/motion-kit-gpui",
+      year: "2026",
+      role: "Creador y mantenedor",
+    },
+    // 01 — Selachi
     {
       title: "Selachi",
       description:
@@ -573,7 +639,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creador y desarrollador (proyecto personal)",
     },
-    // 01 — SIA-SEMUJERES
+    // 02 — SIA-SEMUJERES
     {
       title: "SIA-SEMUJERES",
       description:
@@ -604,7 +670,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Desarrollador full-stack (equipo de 6)",
     },
-    // 02 — Cogniflow
+    // 03 — Cogniflow
     {
       title: "Cogniflow",
       description:
@@ -629,7 +695,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creador y desarrollador full-stack",
     },
-    // 03 — MiniPOS
+    // 04 — MiniPOS
     {
       title: "MiniPOS",
       description:
@@ -654,7 +720,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creador y desarrollador full-stack",
     },
-    // 04 — Yeed
+    // 05 — Yeed
     {
       title: "Yeed",
       description:
@@ -685,7 +751,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Cocreador y desarrollador full-stack",
     },
-    // 05 — ARES
+    // 06 — ARES
     {
       title: "ARES",
       description:
@@ -711,7 +777,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Desarrollador Full-Stack (proyecto en equipo)",
     },
-    // 06 — Foodero
+    // 07 — Foodero
     {
       title: "Foodero",
       description:
@@ -735,7 +801,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Desarrollador Móvil (Implementación UI)",
     },
-    // 07 — PuntoZero Web Hotel
+    // 08 — PuntoZero Web Hotel
     {
       title: "PuntoZero Web Hotel",
       description:
@@ -757,7 +823,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Full-Stack",
     },
-    // 08 — LOON (antes TRON)
+    // 09 — LOON (antes TRON)
     {
       title: "LOON",
       description:
@@ -782,7 +848,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creador y mantenedor",
     },
-    // 09 — Motion Kit
+    // 10 — Motion Kit
     {
       title: "Motion Kit",
       description:
@@ -809,7 +875,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Creador y mantenedor",
     },
-    // 10 — Kayro
+    // 11 — Kayro
     {
       title: "Kayro",
       description:
@@ -833,7 +899,7 @@ export const projects: Projects = {
       year: "2026",
       role: "Desarrollador Full-Stack",
     },
-    // 11 — MedicLife Landing
+    // 12 — MedicLife Landing
     {
       title: "MedicLife Landing",
       description:
@@ -856,7 +922,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Frontend",
     },
-    // 12 — NewMedicLife
+    // 13 — NewMedicLife
     {
       title: "NewMedicLife",
       description:
@@ -881,7 +947,7 @@ export const projects: Projects = {
       role: "Desarrollador Full-Stack",
       video: "https://res.cloudinary.com/dp8yf8nxi/video/upload/q_auto,f_mp4/v1773789455/2026-03-17_16-04-07_qrui2b.mp4",
     },
-    // 13 — Watchlt
+    // 14 — Watchlt
     {
       title: "Watchlt",
       description:
@@ -905,7 +971,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Desarrollador Frontend",
     },
-    // 14 — EcoSend
+    // 15 — EcoSend
     {
       title: "EcoSend",
       description:
@@ -929,7 +995,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Desarrollador Frontend",
     },
-    // 15 — Medic Life
+    // 16 — Medic Life
     {
       title: "Medic Life",
       description:
@@ -952,7 +1018,7 @@ export const projects: Projects = {
       year: "2024",
       role: "Desarrollador Full-Stack",
     },
-    // 16 — Venta en Ruta app
+    // 17 — Venta en Ruta app
     {
       title: "Venta en Ruta app",
       description:
@@ -974,7 +1040,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Móvil",
     },
-    // 17 — PuntoZeroweb POS
+    // 18 — PuntoZeroweb POS
     {
       title: "PuntoZeroweb POS",
       description:
@@ -996,7 +1062,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Full-Stack",
     },
-    // 18 — PuntoZeroweb Landing
+    // 19 — PuntoZeroweb Landing
     {
       title: "PuntoZeroweb Landing",
       description:
@@ -1017,7 +1083,7 @@ export const projects: Projects = {
       year: "2025",
       role: "Desarrollador Frontend",
     },
-    // 19 — PuntoZero Facturación en Línea
+    // 20 — PuntoZero Facturación en Línea
     {
       title: "PuntoZero Facturación en Línea",
       description:
