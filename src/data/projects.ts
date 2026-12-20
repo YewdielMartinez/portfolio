@@ -36,6 +36,38 @@ export interface Projects {
 
 export const projects: Projects = {
   en: [
+    // 00 — Dronte
+    {
+      title: "Dronte",
+      description:
+        "Fast native Windows database manager built in Rust and GPUI for MySQL/MariaDB, PostgreSQL, SQL Server and SQLite: data grid, SQL editor, structure editor and ER diagrams in one local-first app.",
+      image: "/projects/Dronte.png",
+      images: [
+        "/projects/DronteTable.png",
+        "/projects/DronteQuery.png",
+        "/projects/DronteStructure.png",
+        "/projects/DronteDiagram.png",
+      ],
+      naturalShots: true,
+      tags: ["Rust", "GPUI", "Windows", "SQL", "MCP", "Motion Kit GPUI"],
+      kinds: ["backend", "ai"],
+      link: "https://dronte-landing.vercel.app/",
+      gridSize: "wide",
+      detailedDescription:
+        "Dronte is a lightweight, keyboard-friendly database client in the spirit of HeidiSQL, written in Rust with GPUI and my own Motion Kit GPUI library. It connects to MySQL/MariaDB, PostgreSQL, SQL Server and SQLite, opens in about 200 ms, uses ~78 MB of private memory and 0% CPU while idle, and has no account, cloud or telemetry. A cached schema tree feeds Data, Structure, Query and Diagram tabs with a Ctrl+P palette; the grid handles 100,000+ rows with per-column filters, conditional formatting and selection totals, and edits are kept as pending changes whose generated SQL you review before applying. The SQL editor has autocomplete, formatting, history and name suggestions on errors; the structure editor previews every ALTER; and the ER diagram supports auto layout, focus on N hops and SVG export. Production connections are always visible and open read-only, reconnects never replay a write, and sensitive columns are masked. It pairs with the Selachi terminal: agents can fix, explain or convert queries with preview and undo, rows can be sent to a chat, and `dronte --mcp` exposes structure and bounded reads to AI agents. The workspace is split into 18 crates (drivers, SQL splitter, grid, editor, export, ER, HeidiSQL import, MCP and Selachi bridge), with every change gated against a performance baseline.",
+      features: [
+        "Native Rust + GPUI app for MySQL/MariaDB, PostgreSQL, SQL Server and SQLite: ~195 ms to first frame, ~78 MB RAM and 0% idle CPU",
+        "Virtualized grid for 100,000+ rows with per-column filters, conditional formatting, row-as-form view and copy as IN (...), JSON, Markdown or INSERT",
+        "Pending-changes editing and ALTER previews: nothing is written until you review the generated SQL",
+        "SQL editor with autocomplete, formatting, history, saved queries and name suggestions on errors; export to CSV, JSON, Excel, SQL and more",
+        "ER diagrams with auto layout, focus on N hops, saved positions and SVG export; HeidiSQL session import without reading passwords",
+        "Selachi bridge and read-only MCP server (1,000 rows, 10 s) so AI agents can inspect schemas, with production guards and masked sensitive columns",
+      ],
+      github: "https://github.com/YewdielMartinez/dronte",
+      demo: "https://dronte-landing.vercel.app/",
+      year: "2026",
+      role: "Creator & Developer",
+    },
     // 00 — Motion Kit GPUI
     {
       title: "Motion Kit GPUI",
@@ -572,6 +604,38 @@ export const projects: Projects = {
   ],
 
   es: [
+    // 00 — Dronte
+    {
+      title: "Dronte",
+      description:
+        "Gestor de bases de datos nativo y rápido para Windows hecho en Rust y GPUI para MySQL/MariaDB, PostgreSQL, SQL Server y SQLite: grilla de datos, editor SQL, editor de estructura y diagramas ER en una sola app local.",
+      image: "/projects/Dronte.png",
+      images: [
+        "/projects/DronteTable.png",
+        "/projects/DronteQuery.png",
+        "/projects/DronteStructure.png",
+        "/projects/DronteDiagram.png",
+      ],
+      naturalShots: true,
+      tags: ["Rust", "GPUI", "Windows", "SQL", "MCP", "Motion Kit GPUI"],
+      kinds: ["backend", "ai"],
+      link: "https://dronte-landing.vercel.app/",
+      gridSize: "wide",
+      detailedDescription:
+        "Dronte es un cliente de bases de datos ligero y pensado para el teclado, al estilo de HeidiSQL, escrito en Rust con GPUI y mi propia librería Motion Kit GPUI. Se conecta a MySQL/MariaDB, PostgreSQL, SQL Server y SQLite, abre en unos 200 ms, usa ~78 MB de memoria privada y 0 % de CPU en reposo, y no tiene cuentas, nube ni telemetría. Un árbol con el esquema en caché alimenta las pestañas de Datos, Estructura, Consulta y Diagrama, con paleta Ctrl+P; la grilla maneja más de 100 000 filas con filtros por columna, formato condicional y totales de selección, y las ediciones quedan como cambios pendientes cuyo SQL generado revisas antes de aplicarlo. El editor SQL tiene autocompletado, formato, historial y sugerencias de nombres ante errores; el editor de estructura muestra cada ALTER antes de ejecutarlo; y el diagrama ER ofrece acomodo automático, foco a N saltos y exportación a SVG. Las conexiones de producción siempre son visibles y abren en solo lectura, las reconexiones nunca repiten una escritura y las columnas sensibles se enmascaran. Se integra con la terminal Selachi: los agentes pueden corregir, explicar o convertir consultas con vista previa y deshacer, se pueden enviar filas a un chat y `dronte --mcp` expone estructura y lecturas acotadas a agentes de IA. El workspace está dividido en 18 crates (drivers, separador SQL, grilla, editor, exportación, ER, importación de HeidiSQL, MCP y puente con Selachi), y cada cambio se valida contra una línea base de rendimiento.",
+      features: [
+        "App nativa en Rust + GPUI para MySQL/MariaDB, PostgreSQL, SQL Server y SQLite: ~195 ms al primer frame, ~78 MB de RAM y 0 % de CPU en reposo",
+        "Grilla virtualizada para más de 100 000 filas con filtros por columna, formato condicional, vista de fila como formulario y copia como IN (...), JSON, Markdown o INSERT",
+        "Edición con cambios pendientes y vista previa de ALTER: nada se escribe hasta revisar el SQL generado",
+        "Editor SQL con autocompletado, formato, historial, consultas guardadas y sugerencias de nombres; exportación a CSV, JSON, Excel, SQL y más",
+        "Diagramas ER con acomodo automático, foco a N saltos, posiciones guardadas y exportación SVG; importa sesiones de HeidiSQL sin leer contraseñas",
+        "Puente con Selachi y servidor MCP de solo lectura (1 000 filas, 10 s) para que agentes de IA inspeccionen esquemas, con protección de producción y columnas sensibles enmascaradas",
+      ],
+      github: "https://github.com/YewdielMartinez/dronte",
+      demo: "https://dronte-landing.vercel.app/",
+      year: "2026",
+      role: "Creador y desarrollador",
+    },
     // 00 — Motion Kit GPUI
     {
       title: "Motion Kit GPUI",
